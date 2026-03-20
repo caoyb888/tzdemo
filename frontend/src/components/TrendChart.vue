@@ -125,10 +125,11 @@ onUnmounted(() => {
 })
 
 watch(
-  () => store.trendData.length,
+  () => store.trendData,
   () => {
     if (chart) chart.setOption(buildOption(store.trendData))
   },
+  { deep: true },
 )
 </script>
 
