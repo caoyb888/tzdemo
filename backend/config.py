@@ -4,7 +4,7 @@
 # ── 推理模式 ──────────────────────────────────────────────────────
 # "mock" : HSV 颜色阈值规则，无需视频和模型文件，框架阶段使用
 # "onnx" : 训练好的 ONNX 模型，需 models/ 目录下有 .onnx 文件
-INFERENCE_MODE = "mock"
+INFERENCE_MODE = "onnx"
 
 ONNX_MODEL_PATH = "models/ignition_efficientnet.onnx"
 NUM_CLASSES     = 4
